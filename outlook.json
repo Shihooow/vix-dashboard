@@ -1,57 +1,57 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "changes_since_last": [
-    "週末は米国市場が休場で、数値はCboeの12/4清算値(VIX21.67、1〜2限月コンタンゴ+2.51%)のまま変わっていません。",
-    "エヌビディアは12/4に決算書類の提出延長(NT 10-Q)を届け出ており、新たな期限はFOMCと同じ12/9です。過去の内部統制の評価を「今後は依拠すべきでない」としました(過去の財務数値の修正ではないと説明)。",
-    "11月CPIの予想は、前回表示(総合前年比3.9%・コア前月比+0.3%)からやや低い総合前年比3.7%・コア前月比+0.2%(前年比2.9%)となる調査も出ています。",
-    "今週はFOMC・CPIに加え、12/9にブロードコム決算、12/11に米政府のつなぎ予算の期限があります。"
+    "12/7(月)の米国株は下落。S&P500は-1.02%の7,222.54(52週高値から-7.6%)、ナスダック100は-1.64%、SOXは-3.96%の8,991.85(高値から-38.6%)でした。エヌビディアは決算書類の提出遅延への懸念から約-6%、テスラはSpaceXとの合併交渉決裂の報道で約-10%でした。",
+    "VIXは12/7の取引中に21.93(前週末比+0.26)まで上がりました。ただしCboeからの取得が失敗(403)したため、ダッシュボードのVIX・先物の数値は12/4のまま(VIX21.67、1〜2限月コンタンゴ+2.51%)です。",
+    "12/9のFOMCで25bp利上げとなる確率は、金利先物ベースで約93%(11/30)から約99%(12/7)に上がり、ほぼ確実と見られています。",
+    "11月CPIの予想は、前年比3.7%(Forex Fundamentalsのコンセンサス)と3.9%(Continuum Economicsの予想)に分かれています。コアはContinuumの予想で前月比+0.3%前後・前年比3.0%で、前回表示(コア前月比+0.2%)より強めです。"
   ],
-  "fed_funds_rate": "3.75〜4.00%(9月に25bp利上げ、10/28は据え置き)。12/9に4.00〜4.25%への25bp利上げが市場の大方の予想です。",
+  "fed_funds_rate": "3.75〜4.00%(9月に25bp利上げ、10/28は10対2で据え置き)。12/9に4.00〜4.25%への25bp利上げがほぼ確実視されています。",
   "next_fomc": {
     "date": "2026-12-09",
-    "view": "12/8〜9開催(日本時間12/10午前4時に声明)。12/4時点の金利先物では25bp利上げが約93%で、2027年1〜3月にさらに1回+もう1回が約50%、2027年上期までに計3回程度の利上げが織り込まれています。今回は経済見通し(ドット)も更新され、2027年の中央値が25〜50bp引き上げられるかが焦点で、想定より多い利上げが示されれば株式には逆風と見られています。"
+    "view": "12/8〜9に開催され、声明は日本時間12/10午前4時です。12/7時点の金利先物では25bp利上げが約99%で、12/1時点では2027年半ばまでにさらに3回程度の利上げが織り込まれていました。焦点は経済見通し(ドット)の2027年の中央値と反対票の数、それに1月利上げへの示唆です。利上げそのものは織り込み済みのため、株価への影響はこれらの示唆次第と見られています。"
   },
   "next_cpi": {
     "date": "2026-12-10",
-    "consensus": "11月分(日本時間12/10 22:30発表)。予想は総合前月比0.0%〜-0.1%(ガソリン下落)・前年比3.7%前後、コア前月比+0.2%・前年比2.9%前後(CMC Markets、ブルームバーグ調査)。前回10月分は総合前月比+0.4%、コア前月比+0.3%。FOMC翌日の発表のため、上振れなら1月利上げ観測が強まる可能性があります。"
+    "consensus": "11月分で、日本時間12/10 22:30に発表されます。総合の前年比予想は3.7%(Forex Fundamentals)と3.9%(Continuum Economics)。総合の前月比はガソリン下落で0.0%前後、コアは前月比+0.3%前後・前年比3.0%前後(Continuum)の予想です。前回(9月分)の総合前年比は3.7%でした。FOMC翌日の発表のため、コアが上振れれば1月利上げ観測が強まる可能性があります。"
   },
   "next_jobs": {
     "date": "2027-01-08",
-    "consensus": "12月分は予想未公表(日付は通常の第1金曜日を想定)。11月分(12/4発表)は非農業部門雇用者数-0.6万人(予想+8.6万〜9万人)、失業率4.0%(前月4.1%)、平均時給前月比+0.2%。9・10月分は計7.8万人の下方修正。"
+    "consensus": "12月分の予想は未公表です(日付は通常の第1金曜日を想定)。11月分(12/4発表)の非農業部門雇用者数は-0.6万人(予想+8.6万〜9.2万人)、失業率は4.0%(前月4.1%)でした。"
   },
-  "market_view": "S&P500は12/4終値7,297.07で52週高値(7,818.93)から約-6.7%、ナスダック100は約-13.9%と、AI関連を中心とした調整が続いています。下げの材料はOpenAIの売上未達報道とエヌビディアの決算書類提出延長で、同社が12/9の新期限までに10-Qを出せるかが今週の焦点の一つです。FOMCの利上げはほぼ織り込み済みのため、株価はドット(2027年の利上げ回数)、12/10のCPI、12/9のブロードコム決算(オプションは約10%の変動を織り込み)への反応で振れやすい週になりそうです。半導体はSOXが9,362(高値から約-36%)、日経半導体が高値から約-51%と下落率が大きく、急落の種類は引き続き「半導体だけの急落」です。",
-  "vix_view": "VIXは12/4終値21.67で、ルールの最初の段階(VIX20で1単位=100lot)にいます。2単位目のVIX25まではあと約3.3ポイント、3単位目のVIX30までは約8.3ポイントです。先物1〜2限月のコンタンゴ率は+2.51%(12月限20.69・1月限21.21)と目安の5.6%を下回り、ショート側のロールダウンは小さめです。12/9はFOMC・エヌビディアの提出期限・ブロードコム決算が重なり、12/10にCPI、12/11に政府予算期限、12/16にVIX12月限の満期と材料が集中しているため、25方向へ上振れる可能性と、イベント通過後に低下する可能性の両方があります。本内容は公開情報の要約であり、投資助言ではありません。",
+  "market_view": "S&P500は12/7終値7,222.54で、52週高値(7,818.93)から-7.6%、50日線からも約3〜4%下と調整が続いています。ナスダック100は高値から-15.3%で、下げの中心はAI・ハイテクの大型株です。直接の材料はエヌビディアの決算書類の提出遅延と、テスラの合併交渉決裂の報道でした。FOMCの利上げは織り込み済みのため、今週はドット(2027年の利上げ回数)、12/9のエヌビディアの提出期限とブロードコム決算、12/10のCPIへの反応で上下どちらにも振れやすい地合いです。半導体はSOXが1日で-3.96%、高値から-38.6%となり、日経半導体も高値から-51.7%と下落率が大きく、急落の種類は引き続き「半導体だけの急落」です。",
+  "vix_view": "ダッシュボードの基準値は12/4終値のVIX21.67です(12/7の取引中は21.93、終値は未取得)。ルールでは最初の段階(VIX20で1単位=100lot)にいて、2単位目のVIX25まであと約3.3ポイント、3単位目のVIX30まで約8.3ポイントです。先物1〜2限月のコンタンゴ率は+2.51%(12/4清算値:12月限20.69・1月限21.21)で、目安の5.6%を下回っています。ショート側のロールダウンは小さく、ルール上は積み増しを見送る水準です。12/9はFOMC・エヌビディアの提出期限・ブロードコム決算が重なり、12/10にCPI、12/16にVIX12月限の満期があります。25方向への上振れと、イベント通過後の低下の両方に備える局面です。本内容は公開情報の要約であり、投資助言ではありません。",
   "sources": [
     {
-      "label": "Marc to Market: Week Ahead: Fed to Hike After Economy Loses Jobs and before Soft November Headline CPI(2026-12-05)",
-      "url": "https://www.marctomarket.com/2026/12/week-ahead-fed-to-hike-after-economy.html"
+      "label": "Motley Fool: Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen and Tesla Plunges 10%(2026-12-07)",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout/"
+    },
+    {
+      "label": "ad-hoc-news: VIX Rises 1.20% as Fed Meeting Keeps Volatility Elevated(2026-12-07)",
+      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-rises-1-20-prozent-as-fed-meeting-keeps-volatility-elevated/70655672"
+    },
+    {
+      "label": "FrenzyCap: December 2026 FOMC Meeting Rate Probabilities(2026-12-07時点)",
+      "url": "https://www.frenzycap.com/fedwatch/2026-12-09"
+    },
+    {
+      "label": "Freekonomist: Fed rate hike next week: what is expected on December 9(2026-12-06)",
+      "url": "https://freekonomist.com/en/news/fed-rate-hike-december-9-preview-2026-12-06/"
+    },
+    {
+      "label": "Continuum Economics: Preview: Due December 10 - U.S. November CPI(2026-12-05更新)",
+      "url": "https://continuumeconomics.com/a/709c624a/preview-due-december-10-us-november-cpi-gasoline-to-slip-but-core-rate-to-remain-firm"
+    },
+    {
+      "label": "Forex Fundamentals: US CPI 2026-12-10",
+      "url": "https://forexfundamentals.com/economic-calendar/us-cpi/2026-12-10"
     },
     {
       "label": "CMC Markets: The Week Ahead: Fed meeting, US CPI, Broadcom earnings(2026-12-04)",
       "url": "https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-fed-meeting-us-cpi-broadcom-earnings"
     },
     {
-      "label": "Filing Insights: NVIDIA's Late 10-Q: What the SEC Form NT 10-Q Filed Dec 4 Tells Investors",
-      "url": "https://filinginsights.substack.com/p/nvidias-late-10-q-what-the-sec-form"
-    },
-    {
-      "label": "TechCrunch: In new SEC filing, Nvidia faults its own bosses as Huang probe continues(2026-12-04)",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
-    },
-    {
-      "label": "The Company Chronicle: OpenAI worries wipe out the S&P 500's week(2026-12-04 終値)",
-      "url": "https://thecompanychronicle.com/story/stocks-close-openai-nvidia-nasdaq-chips-slide-sp-500-flat-week-december-4-2026"
-    },
-    {
-      "label": "BigGo Finance: Rate futures still price 92.6% odds of December hike(2026-12-04)",
-      "url": "https://finance.biggo.com/news/e60e64ba-c58e-4480-8130-5d2047c02df8"
-    },
-    {
-      "label": "Verified Investing: November 2026 NFP",
-      "url": "https://verifiedinvesting.com/blogs/us-economic-metrics/non-farm-payroll-november-2026"
-    },
-    {
-      "label": "Cboe / Yahoo Finance(先物清算値・12/4の各指数、ダッシュボード取得データ)",
+      "label": "Cboe / Yahoo Finance(先物清算値・各指数、ダッシュボード取得データ)",
       "url": "https://shihooow.github.io/vix-dashboard/"
     }
   ]
