@@ -1,54 +1,55 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "changes_since_last": [
-    "前回(12/12)以降、米国市場の新しい取引日はなく、株価指数・VIX・金利見通しに主要な変化はありません。",
-    "先物1〜2限月のコンタンゴ率は12/11清算値で-2.6%となり、前回記載の-5.59%(12/10清算値)から逆鞘幅が縮まりました。2〜3限月は+0.06%とほぼ横ばいです。",
-    "ダッシュボードの基準日が12/11に進み、VIXの基準値は26.23から23.25になりました。",
-    "今週(12/14〜18)は、15日PPI、16日小売売上高とVIX12月限の満期、17日マイクロン決算とBoE・ECB会合、18日のクォーターリーSQが予定されています。"
+    "ダッシュボードの基準日が12/11から12/18に進み、VIXは23.25から17.39に下がりました。週間では-25.2%で、ルール上は1単位目(VIX20)を下回る「待機」の水準に戻りました。",
+    "先物1〜2限月のコンタンゴ率は-2.6%(12/11清算値)から+4.11%(12/18清算値)に転じ、逆鞘が解消しました。ただし目安の5.6%にはまだ届いていません。",
+    "S&P500は12/11の7,066.17から12/18の7,301.33(週間+3.33%)に戻し、52週高値からの下落率は-9.6%から-6.6%に縮まりました。SOXは週間+11.2%と大きく反発しました。",
+    "1月FOMCの利上げ織り込みは、CME FedWatchで約80%(12/15時点)と、前回(約67〜80%)から高い水準のままです。",
+    "今週(12/21〜25)は23日にGDP確定値・11月PCE、24日は短縮取引、25日はクリスマスで休場です。"
   ],
-  "fed_funds_rate": "4.00〜4.25%(12/9に12対0で25bp利上げ。9月に続き今年2回目)。FRBの新しい見通しでは2027年末の政策金利の中央値が4.6%で、2027年にあと2回程度の利上げが想定されています。",
+  "fed_funds_rate": "4.00〜4.25%(12/9に12対0で25bp利上げ)。12月のFRB見通しでは2027年末の政策金利の中央値が4.6%(9月時点4.1%)で、2027年にあと2回程度の利上げが想定されています。",
   "next_fomc": {
     "date": "2027-01-27",
-    "view": "1/26〜27開催で、結果は日本時間1/28早朝の見込みです。1月の追加利上げの織り込みは、12/10〜11時点で予測市場が約67%、CPI直後のCME FedWatchが約80%と、利上げがメインシナリオです。モルガン・スタンレーとバークレイズは2027年に少なくとも2回の利上げを予想しています。1/8の雇用統計と1/13のCPIで確率が動く可能性があります。"
+    "view": "1/26〜27開催で、結果は日本時間1/28早朝の見込みです。CME FedWatchでは1月の25bp利上げ(4.25〜4.50%)の確率が80.4%、据え置きが19.6%です(12/15時点)。予測市場(Kalshi・Polymarket)も約82.5%(12/17時点)と、利上げがメインシナリオです。1/8の雇用統計と1/13のCPIで確率が動く可能性があります。"
   },
   "next_cpi": {
     "date": "2027-01-13",
-    "consensus": "12月分は日本時間1/13 22:30発表予定で、市場予想はまだ出ていません。前回の11月分(12/10発表)は総合が前月比-0.1%・前年比3.7%、コアが前月比+0.2%・前年比2.9%で、いずれも予想どおりでした。"
+    "consensus": "12月分は日本時間1/13 22:30発表予定で、市場予想はまだ出ていません。前回の11月分は総合が前月比-0.1%・前年比3.7%、コアが前年比2.9%でした。"
   },
   "next_jobs": {
     "date": "2027-01-08",
-    "consensus": "12月分は日本時間1/8 22:30発表予定で、予想は未公表です。前回の11月分(12/4発表)は非農業部門雇用者数-0.6万人(予想+8.6万〜9.0万人)、失業率4.0%でした。"
+    "consensus": "12月分は日本時間1/8 22:30発表予定で、予想は未公表です。前回の11月分は非農業部門雇用者数-0.6万人、失業率4.0%で、9・10月分は合計7.8万人下方修正されました。"
   },
-  "market_view": "S&P500は12/11終値7,066.17で週間-3.2%、52週高値から-9.6%と、調整局面(-10%)の目前にあります。12/10に200日移動平均線を下回り、12/11時点でSPYは200日線より約4.1%下にあるため、テクニカル面では弱い状態が続いています。FRBの追加利上げ観測に加え、AIデータセンターの資金調達や電力の制約への不安が重しになっています。一方、原油安と長期金利の低下は支えになりえます。今週はPPI・小売売上高に加え、オラクル(14日)とマイクロン(17日)の決算がAI関連の需要を確かめる材料になります。18日のクォーターリーSQの前後は値動きが荒くなる可能性もあります。半導体は、SOXが12/11に+4.24%と反発したものの高値から-37.4%で、日経半導体は-54.7%と日本側の下げのほうが深い状態です。",
-  "vix_view": "ダッシュボードの基準値は12/11終値の23.25で、ルールではVIX20の1単位目の水準にあたります。次の2単位目(VIX25)まではあと約1.8ポイント、3単位目(VIX30)まではあと約6.8ポイントです。12/10には終値26.23をつけており、25を一度上回っています。先物1〜2限月のコンタンゴ率は-2.6%(12/11清算値)と逆鞘のままで、ショートの調整金は逆風です。ダッシュボードの目安も「ノーポジ推奨」の帯にあります。12/16にVIX12月限が満期を迎え、期近が1月限(12/11清算値22.65)に移ります。また、今週のPPI・マイクロン決算・SQ、1月の雇用統計・CPIの前後はボラティリティが再び高まる可能性があります。本内容は公開情報の要約であり、投資助言ではありません。",
+  "market_view": "S&P500は12/18終値7,301.33で、週の前半に6,893.46(高値から-11.8%)まで下げたあと、木・金の2日で大きく戻しました。それでも200日移動平均線(約7,381)と50日線(約7,439)はまだ下回っており、ナスダックでは50日線が200日線を下回る「デッドクロス」も出ているため、戻りが本格的な反転かはまだ確認できていません。10年債利回りが4.98%と5%目前で、23日の11月PCEが強ければ金利上昇を通じて再び売られるリスクがあります。一方、クリスマス前後は取引が薄く、例年はこの時期に値動きが落ち着きやすい面もあります。半導体は、米国の新たな輸出規制が見送られたとの見方でSOXが週間+11.2%と反発しましたが高値から-30.3%、日経半導体は週間+7.6%でも高値から-51.2%と深い下落が続いています。マイクロンは過去最高の決算を出しましたが、見通しが期待に届かず12/18に-6.2%となりました。",
+  "vix_view": "ダッシュボードの基準値は12/18終値の17.39で、ルールではVIX20未満の「待機」の段階です。1単位目(VIX20)まではあと約2.6ポイント、2単位目(VIX25)まではあと約7.6ポイントです。VIXは12/15に取引時間中に25.57まで上がったあと、週末にかけて急低下しました。先物1〜2限月のコンタンゴ率は+4.11%(12/18清算値、1月限19.60・2月限20.41)と順鞘に戻りましたが、ダッシュボードの目安(5.6%)は下回っており、「新規・積み増し見送り」の帯にあります。23日のPCE、年明けの雇用統計(1/8)・CPI(1/13)・FOMC(1/27)の前後はボラティリティが再び高まる可能性があります。本内容は公開情報の要約であり、投資助言ではありません。",
   "sources": [
     {
-      "label": "The Glass Desk: Weekly Market Review: Fed Hike, SPY Under 200-Day(2026-12-11)",
-      "url": "https://theglassdesk.substack.com/p/weekly-market-review-dec-11-2026"
+      "label": "The Glass Desk: Weekly Market Review: Chips Rip Back, SPY Under 200-Day(2026-12-18)",
+      "url": "https://theglassdesk.substack.com/p/weekly-market-review-dec-18-2026"
     },
     {
-      "label": "Godzilla Trader: Monday 14 December",
-      "url": "https://godzillatrader.substack.com/p/monday-14-december"
+      "label": "CEO Economy: S&P 500 jumps 1.46% to 7,301.33(2026-12-18)",
+      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"
     },
     {
-      "label": "Investing.com: Stocks to watch in the week ahead: December 14–18, 2026",
-      "url": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-1418-2026-5083158"
+      "label": "Lance Roberts: Bull Bear Report: Week Of December 18, 2026",
+      "url": "https://lanceroberts.substack.com/p/bull-bear-report-week-of-december-2d8"
     },
     {
-      "label": "AP/Yahoo Finance: How major US stock indexes fared Friday 12/11/2026",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html"
+      "label": "Gate News: Fed Rate Hike Probability Hits 80.4% for January 2027(2026-12-15)",
+      "url": "https://www.gate.com/news/detail/fed-rate-hike-probability-hits-804-for-january-2027-cme-data-shows-26299899"
     },
     {
-      "label": "Tilt: January Fed Rate Hike Odds Climb to 80%(2026-12-10)",
-      "url": "https://tilt.now/news/story/2026-12-10-january-fed-rate-hike-odds-climb-to-80-as-supercore-5e3o6npn6ba0zv12m0scfwxo6"
+      "label": "MarketIntelLabs: Will the Fed hike in January 2027?(2026-12-17)",
+      "url": "https://marketintellabs.com/research/fed-january-2027-hike-odds"
     },
     {
-      "label": "IBKR Campus: January Rate Hike Odds at 67% Following December's FOMC",
-      "url": "https://www.interactivebrokers.com/campus/traders-insight/prediction-market/january-rate-hike-odds-at-67-following-decembers-fomc-dec-10-2026/"
+      "label": "Govtschemes: Fed Rate Hike in January 2027(2026-12-20)",
+      "url": "https://govtschemes.org/fed-rate-hike-in-january-2027-date-odds-and-what-the-latest-economic-data-signals/"
     },
     {
-      "label": "BLS: Release Schedule January 2027",
-      "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+      "label": "StockAnalysis: Micron Q1 FY2027 results(2026-12-17)",
+      "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
     },
     {
       "label": "Cboe / Yahoo Finance(先物清算値・各指数、ダッシュボード取得データ)",
