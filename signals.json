@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-21",
-  "generated_at": "2026-12-23T10:49:49",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-23T11:38:16",
   "closes": {
-    "vix": 17.0,
-    "vix3m": 19.89,
-    "vix9d": 14.83,
-    "skew": 150.7,
-    "spx": 7349.16
+    "vix": 17.35,
+    "vix3m": 20.13,
+    "vix9d": 15.0,
+    "skew": 152.34,
+    "spx": 7318.07
   },
   "stale": {},
   "history_tail": [
@@ -2109,9 +2109,15 @@
       "vix": 17.0,
       "vix3m": 19.89,
       "skew": 150.7
+    },
+    {
+      "date": "2026-12-22",
+      "vix": 17.35,
+      "vix3m": 20.13,
+      "skew": 152.34
     }
   ],
-  "csv_last": "2026-12-21",
+  "csv_last": "2026-12-22",
   "trading_days": [
     "2025-08-01",
     "2025-08-04",
@@ -2462,30 +2468,31 @@
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
   ],
   "quotes_used": {},
   "latest_quote": null,
   "futures": {
     "exp1": "2027-01-20",
-    "f1": 19.2039,
+    "f1": 19.4596,
     "exp2": "2027-02-17",
-    "f2": 20.0461,
+    "f2": 20.2685,
     "roll_date": "2027-01-19",
-    "date": "2026-12-21"
+    "date": "2026-12-22"
   },
-  "contango_12_pct": 4.39,
-  "contango_23_pct": 2.38,
-  "est_ratio": 15.8,
-  "est_yen_per_lot_day": 3.47,
+  "contango_12_pct": 4.16,
+  "contango_23_pct": 2.07,
+  "est_ratio": 15.0,
+  "est_yen_per_lot_day": 3.3,
   "carry_zone": {
     "label": "新規・積み増し見送り(5.6%未満)",
     "class": "danger"
   },
-  "spx_vs_ma50_pct": -0.95,
-  "rv20": 20.88,
-  "vix_minus_rv": -3.88,
-  "vix9d_over_vix": 0.872,
+  "spx_vs_ma50_pct": -1.24,
+  "rv20": 20.86,
+  "vix_minus_rv": -3.51,
+  "vix9d_over_vix": 0.865,
   "regime_signals": [
     {
       "name": "株は好調なのにカーブが平ら",
@@ -2516,30 +2523,30 @@
     "vix_band": "17〜20",
     "down_pt": 2.9,
     "up_pt": 4.8,
-    "carry_pt_20d": 0.63,
-    "remaining_pt": 3.53,
+    "carry_pt_20d": 0.6,
+    "remaining_pt": 3.5,
     "take_profit": false
   },
   "stress_per_100lot": [
     {
       "to": 20,
-      "loss_yen": -46500
+      "loss_yen": -41075
     },
     {
       "to": 25,
-      "loss_yen": -124000
+      "loss_yen": -118575
     },
     {
       "to": 30,
-      "loss_yen": -201500
+      "loss_yen": -196075
     },
     {
       "to": 35,
-      "loss_yen": -279000
+      "loss_yen": -273575
     },
     {
       "to": 40,
-      "loss_yen": -356500
+      "loss_yen": -351075
     }
   ]
 }
