@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-22",
-  "generated_at": "2026-12-24T10:59:41",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-24T11:47:44",
   "closes": {
-    "vix": 17.35,
-    "vix3m": 20.13,
-    "vix9d": 15.0,
-    "skew": 152.34,
-    "spx": 7318.07
+    "vix": 15.68,
+    "vix3m": 19.16,
+    "vix9d": 12.75,
+    "skew": 154.8,
+    "spx": 7378.44
   },
   "stale": {},
   "history_tail": [
@@ -2115,9 +2115,15 @@
       "vix": 17.35,
       "vix3m": 20.13,
       "skew": 152.34
+    },
+    {
+      "date": "2026-12-23",
+      "vix": 15.68,
+      "vix3m": 19.16,
+      "skew": 154.8
     }
   ],
-  "csv_last": "2026-12-22",
+  "csv_last": "2026-12-23",
   "trading_days": [
     "2025-08-01",
     "2025-08-04",
@@ -2469,30 +2475,31 @@
     "2026-12-17",
     "2026-12-18",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
   ],
   "quotes_used": {},
   "latest_quote": null,
   "futures": {
     "exp1": "2027-01-20",
-    "f1": 19.4596,
+    "f1": 19.005,
     "exp2": "2027-02-17",
-    "f2": 20.2685,
+    "f2": 19.9525,
     "roll_date": "2027-01-19",
-    "date": "2026-12-22"
+    "date": "2026-12-23"
   },
-  "contango_12_pct": 4.16,
-  "contango_23_pct": 2.07,
-  "est_ratio": 15.0,
-  "est_yen_per_lot_day": 3.3,
+  "contango_12_pct": 4.99,
+  "contango_23_pct": 2.59,
+  "est_ratio": 17.9,
+  "est_yen_per_lot_day": 3.93,
   "carry_zone": {
     "label": "新規・積み増し見送り(5.6%未満)",
     "class": "danger"
   },
-  "spx_vs_ma50_pct": -1.24,
-  "rv20": 20.86,
-  "vix_minus_rv": -3.51,
-  "vix9d_over_vix": 0.865,
+  "spx_vs_ma50_pct": -0.33,
+  "rv20": 20.98,
+  "vix_minus_rv": -5.3,
+  "vix9d_over_vix": 0.813,
   "regime_signals": [
     {
       "name": "株は好調なのにカーブが平ら",
@@ -2515,38 +2522,38 @@
     {
       "name": "カーブが平らでVIXも低め",
       "rule": "コンタンゴ5%未満、VIX17未満",
-      "hit": false,
+      "hit": true,
       "stat": "20営業日以内にVIX20超え 35%(平時28%)"
     }
   ],
   "exit": {
-    "vix_band": "17〜20",
-    "down_pt": 2.9,
-    "up_pt": 4.8,
-    "carry_pt_20d": 0.6,
-    "remaining_pt": 3.5,
-    "take_profit": false
+    "vix_band": "15〜17",
+    "down_pt": 1.9,
+    "up_pt": 4.7,
+    "carry_pt_20d": 0.71,
+    "remaining_pt": 2.61,
+    "take_profit": true
   },
   "stress_per_100lot": [
     {
       "to": 20,
-      "loss_yen": -41075
+      "loss_yen": -66960
     },
     {
       "to": 25,
-      "loss_yen": -118575
+      "loss_yen": -144460
     },
     {
       "to": 30,
-      "loss_yen": -196075
+      "loss_yen": -221960
     },
     {
       "to": 35,
-      "loss_yen": -273575
+      "loss_yen": -299460
     },
     {
       "to": 40,
-      "loss_yen": -351075
+      "loss_yen": -376960
     }
   ]
 }
